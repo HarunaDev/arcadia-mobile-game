@@ -3,8 +3,8 @@ import { Text, View } from "react-native";
 
 export default function Score() {
   return (
-    <View>
-      <Text>Scores </Text>
+    <View className="flex-1 justify-center items-center">
+      <Text className="text-center">Scores </Text>
     </View>
   );
 }
