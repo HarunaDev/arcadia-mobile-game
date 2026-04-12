@@ -5,9 +5,9 @@ export default function TabsLayout() {
   const user = useAppSelector((state) => state.app.user);
 
 //   🚫 Not logged in → block access
-  if (!user) {
-    return <Redirect href="/(auth)/signin" />;
-  }
+//   if (!user) {
+//     return <Redirect href="/(auth)/signin" />;
+//   }
 
   return (
     <Tabs screenOptions={{ headerShown: false }}>
