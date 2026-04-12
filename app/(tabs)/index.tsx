@@ -7,7 +7,7 @@ import {
   ImageBackground,
 } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
-import { JSX } from "react";
+import type { JSX } from "react";
 
 interface Mission {
   id: string;
@@ -47,13 +47,13 @@ export default function Index(): JSX.Element {
   return (
     <ScrollView className="flex-1 bg-[#0B0F2A] px-4 pt-8">
       {/* header */}
-      <View className="flex-row justify-between items-center mb-6">
+      {/* <View className="flex-row justify-between items-center mb-6">
         <Text className="text-white text-lg font-bold">NEON ETHER</Text>
 
         <TouchableOpacity className="bg-purple-600 px-4 py-2 rounded-full">
           <Text className="text-white text-sm font-semibold">Play</Text>
         </TouchableOpacity>
-      </View>
+      </View> */}
 
       {/* Hero Banner */}
       <ImageBackground
@@ -120,46 +120,37 @@ export default function Index(): JSX.Element {
       {/* New Arrivals */}
       <View>
         <View className="flex-row justify-between mb-3">
-            <Text className="text-white font-semibold text-lg">New Arrivals</Text>
+          <Text className="text-white font-semibold text-lg">New Arrivals</Text>
         </View>
 
         {/* Game Card */}
         <View className="bg-[#141A3A] p-4 rounded-xl mb-4">
-            <Text className="text-cyan-400 text-xs mb-1">RPG * ACTION</Text>
+          <Text className="text-cyan-400 text-xs mb-1">RPG * ACTION</Text>
 
-            <Text className="text-white font-bold text-lg mb-1">VOID HUNTERS</Text>
+          <Text className="text-white font-bold text-lg mb-1">
+            VOID HUNTERS
+          </Text>
 
-            <Text className="text-gray-400 text-sm mb-3">
+          <Text className="text-gray-400 text-sm mb-3">
             Explore the depths of fractured galaxies
           </Text>
 
-          <Text className="text-purple-400 text-xs">
-            2.4k playing
-          </Text>
+          <Text className="text-purple-400 text-xs">2.4k playing</Text>
         </View>
 
         <View className="bg-[#141A3A] p-4 rounded-xl mb-4">
-        <Text className="text-red-400 text-xs mb-1">
-            CARD GAME
-          </Text>
+          <Text className="text-red-400 text-xs mb-1">CARD GAME</Text>
 
-          <Text className="text-white font-bold text-lg">
-            GLITCH DECK
-          </Text>
-
+          <Text className="text-white font-bold text-lg">GLITCH DECK</Text>
         </View>
 
         <View className="bg-[#141A3A] p-4 rounded-xl mb-4">
-            <Text className="text-yellow-400 text-xs mb-1">PUZZLE</Text>
-            <Text className="text-white font-bold text-lg">
-            LOGIC CORE
-          </Text>
+          <Text className="text-yellow-400 text-xs mb-1">PUZZLE</Text>
+          <Text className="text-white font-bold text-lg">LOGIC CORE</Text>
         </View>
 
         <View className="bg-[#1A1F4A] p-5 rounded-xl mb-10">
-        <Text className="text-purple-400 text-xs mb-1">
-            COMPETITIVE
-          </Text>
+          <Text className="text-purple-400 text-xs mb-1">COMPETITIVE</Text>
 
           <Text className="text-white font-bold text-lg mb-2">
             PVP ARENA: SEASON 1
@@ -168,7 +159,6 @@ export default function Index(): JSX.Element {
           <Text className="text-gray-400 text-sm">
             Stake your claim in the world’s first decentralized battleground.
           </Text>
-
         </View>
       </View>
     </ScrollView>
