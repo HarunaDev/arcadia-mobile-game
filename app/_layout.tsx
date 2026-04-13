@@ -7,9 +7,7 @@ import "./globals.css";
 export default function RootLayout() {
   return (
     <Provider store={store}>
-      {/* <SafeAreaView > */}
-      <Slot /> {/* ✅ REQUIRED */}
-      {/* </SafeAreaView> */}
+      <Slot />
     </Provider>
   );
 }
