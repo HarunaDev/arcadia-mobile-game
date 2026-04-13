@@ -1,7 +1,6 @@
-import { View, Text, ScrollView } from "react-native";
-import { FC } from "react";
-import { useRef } from "react";
-import { useScrollToTopOnFocus } from "../hooks/useScrollToTopOnFocus";
+import { FC, useRef } from "react";
+import { ScrollView, Text, View } from "react-native";
+import { useScrollToTopOnFocus } from "../../hooks/useScrollToTopOnFocus";
 
 interface LeaderboardEntry {
   id: string;

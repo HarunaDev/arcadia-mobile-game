@@ -1,8 +1,8 @@
 // components/AuthGuard.tsx
-import { useEffect } from "react";
 import { Href, useRouter } from "expo-router";
-import { useAppSelector } from "../../redux/hooks";
-import { View, ActivityIndicator } from "react-native";
+import { useEffect } from "react";
+import { ActivityIndicator, View } from "react-native";
+import { useAppSelector } from "../redux/hooks";
 
 export function AuthGuard({ children, redirectTo }: { children: React.ReactNode; redirectTo: Href }) {
   const user = useAppSelector((state) => state.app.user);

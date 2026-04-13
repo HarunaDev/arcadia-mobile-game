@@ -9,10 +9,9 @@
 //   );
 // }
 
-import { View, Text, ScrollView, Image } from "react-native";
-import { FC } from "react";
-import { useRef } from "react";
-import { useScrollToTopOnFocus } from "../hooks/useScrollToTopOnFocus";
+import { FC, useRef } from "react";
+import { Image, ScrollView, Text, View } from "react-native";
+import { useScrollToTopOnFocus } from "../../hooks/useScrollToTopOnFocus";
 
 interface StatCardProps {
   label: string;

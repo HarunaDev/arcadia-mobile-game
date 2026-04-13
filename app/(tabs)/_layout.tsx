@@ -1,11 +1,10 @@
-import { AuthGuard } from "../components/AuthGuard";
-import { Tabs, Redirect } from "expo-router";
-import { useAppSelector } from "../../redux/hooks";
-import { HeaderProvider } from "../contexts/HeaderContext";
-import { View } from "react-native";
-import DynamicHeader from "../components/DynamicHeader";
 import { icons } from "@/constants/icons";
-import TabIcon from "../components/TabIcon";
+import { Tabs } from "expo-router";
+import { View } from "react-native";
+import { AuthGuard } from "../../components/AuthGuard";
+import DynamicHeader from "../../components/DynamicHeader";
+import TabIcon from "../../components/TabIcon";
+import { HeaderProvider } from "../../contexts/HeaderContext";
 
 export default function TabsLayout() {
   //   const user = useAppSelector((state) => state.app.user);

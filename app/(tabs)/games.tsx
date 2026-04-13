@@ -1,14 +1,14 @@
 // import { Link } from "expo-router";
-import {
-  Text,
-  View,
-  TextInput,
-  ScrollView,
-  TouchableOpacity,
-} from "react-native";
 import type { JSX } from "react";
-import { useScrollToTopOnFocus } from "../hooks/useScrollToTopOnFocus";
 import { useRef } from "react";
+import {
+    ScrollView,
+    Text,
+    TextInput,
+    TouchableOpacity,
+    View,
+} from "react-native";
+import { useScrollToTopOnFocus } from "../../hooks/useScrollToTopOnFocus";
 
 interface Game {
   id: string;

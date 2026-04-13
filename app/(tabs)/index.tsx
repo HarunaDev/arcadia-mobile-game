@@ -1,15 +1,15 @@
 // import { Link } from "expo-router";
-import {
-  Text,
-  View,
-  ScrollView,
-  TouchableOpacity,
-  ImageBackground,
-} from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import type { JSX } from "react";
-import { useScrollToTopOnFocus } from "../hooks/useScrollToTopOnFocus";
 import { useRef } from "react";
+import {
+    ImageBackground,
+    ScrollView,
+    Text,
+    TouchableOpacity,
+    View,
+} from "react-native";
+import { useScrollToTopOnFocus } from "../../hooks/useScrollToTopOnFocus";
 
 interface Mission {
   id: string;

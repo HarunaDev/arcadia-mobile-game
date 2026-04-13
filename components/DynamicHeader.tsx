@@ -1,4 +1,4 @@
-import { View, Text, TouchableOpacity } from "react-native";
+import { Text, TouchableOpacity, View } from "react-native";
 import { useHeader } from "../contexts/HeaderContext";
 
 export default function DynamicHeader() {
