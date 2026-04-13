@@ -5,7 +5,7 @@ export default function DynamicHeader() {
   const { showPlayButton, onPlayPress } = useHeader();
 
   return (
-    <View className="flex-row justify-between items-center px-4 pt-8">
+    <View className="flex-row justify-between items-center px-4 pt-8 pb-4">
       <Text className="text-white text-lg font-bold">NEON ETHER</Text>
       
       {showPlayButton && (
