@@ -8,6 +8,8 @@ import {
 } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import type { JSX } from "react";
+import { useScrollToTopOnFocus } from "../hooks/useScrollToTopOnFocus";
+import { useRef } from "react";
 
 interface Mission {
   id: string;
@@ -44,8 +46,12 @@ const missions: Mission[] = [
 ];
 
 export default function Index(): JSX.Element {
+  const scrollRef = useRef<ScrollView>(null);
+
+  // ✅ Just call the hook
+  useScrollToTopOnFocus(scrollRef);
   return (
-    <ScrollView className="flex-1 bg-[#0B0F2A] px-4 pt-8">
+    <ScrollView className="flex-1 bg-[#0B0F2A] px-4 pt-8" ref={scrollRef}>
       {/* header */}
       {/* <View className="flex-row justify-between items-center mb-6">
         <Text className="text-white text-lg font-bold">NEON ETHER</Text>

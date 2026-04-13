@@ -7,6 +7,8 @@ import {
   TouchableOpacity,
 } from "react-native";
 import type { JSX } from "react";
+import { useScrollToTopOnFocus } from "../hooks/useScrollToTopOnFocus";
+import { useRef } from "react";
 
 interface Game {
   id: string;
@@ -41,12 +43,16 @@ const games: Game[] = [
 ];
 
 export default function Games(): JSX.Element {
-  return (
-    <ScrollView className="flex-1 bg-[#0B0F2A] px-4 pt-8">
-        {/* Header */}
-        {/* <Text className="text-white text-lg font-bold mb-4">NEON ETHER</Text> */}
+  const scrollRef = useRef<ScrollView>(null);
 
-        {/* 🔹 Search */}
+  // ✅ Just call the hook
+  useScrollToTopOnFocus(scrollRef);
+  return (
+    <ScrollView className="flex-1 bg-[#0B0F2A] px-4 pt-8" ref={scrollRef}>
+      {/* Header */}
+      {/* <Text className="text-white text-lg font-bold mb-4">NEON ETHER</Text> */}
+
+      {/* 🔹 Search */}
       <TextInput
         placeholder="Search arcade titles..."
         placeholderTextColor="#888"
@@ -67,38 +73,27 @@ export default function Games(): JSX.Element {
 
       {/* 🔹 Game List */}
       {games.map((game) => (
-        <View
-          key={game.id}
-          className="bg-[#141A3A] p-4 rounded-xl mb-3"
-        >
-          <Text className="text-white font-bold text-base">
-            {game.title}
-          </Text>
+        <View key={game.id} className="bg-[#141A3A] p-4 rounded-xl mb-3">
+          <Text className="text-white font-bold text-base">{game.title}</Text>
 
           <Text className="text-gray-400 text-sm">
             ⭐ {game.rating} • {game.players}
           </Text>
 
-          <Text className="text-purple-400 text-xs mt-1">
-            {game.tag}
-          </Text>
+          <Text className="text-purple-400 text-xs mt-1">{game.tag}</Text>
         </View>
       ))}
 
       {/* 🔹 Featured Banner */}
       <View className="bg-[#1A1F4A] p-5 rounded-xl mt-6 mb-10">
-        <Text className="text-purple-400 text-xs mb-1">
-          EXCLUSIVE
-        </Text>
+        <Text className="text-purple-400 text-xs mb-1">EXCLUSIVE</Text>
 
         <Text className="text-white font-bold text-lg mb-2">
           VOID WALKER: ZERO
         </Text>
 
         <TouchableOpacity className="bg-cyan-400 px-4 py-2 rounded-full self-start">
-          <Text className="text-black font-semibold">
-            Join Waitlist
-          </Text>
+          <Text className="text-black font-semibold">Join Waitlist</Text>
         </TouchableOpacity>
       </View>
     </ScrollView>
